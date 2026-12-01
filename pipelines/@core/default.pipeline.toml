@@ -1,0 +1,17 @@
+blend_mode = 0
+
+[vertex_shader]
+target_pack_id = "@self"
+resource_id = "default"
+resource_type = "shader_vert"
+
+[fragment_shader]
+target_pack_id = "@self"
+resource_id = "default"
+resource_type = "shader_frag"
+
+[[vertex_uniform_block]]
+target_pack_id = "@self"
+resource_id = "default"
+resource_type = "uniform_block"
+
