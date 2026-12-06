@@ -5,5 +5,5 @@ resource_type = "texture"
 
 [pipeline]
 target_pack_id = "@core"
-resource_id = "alpha"
+resource_id = "default"
 resource_type = "pipeline"
